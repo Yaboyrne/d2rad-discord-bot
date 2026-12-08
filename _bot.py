@@ -67,7 +67,7 @@ ACTIVITY_DATA = {
     },
 
     # Dungeons
-    "Shattered Throne": {
+    "The Shattered Throne": {
         "image": "https://res.cloudinary.com/ybmedia/image/upload/c_crop,e_improve,h_432,w_768,x_0,y_41/c_fill,f_auto,h_900,q_auto,w_1600/v1/m/a/1/a1fc4f86a56ba3ba29b4eacc7cefd6f2b61a045d/destiny-2-shattered-throne-dungeon-guide-2026.webp",
         "exotic": "Wish-Ender (Quest)",
         "loot": "Retold Tale, Waking Vigil, Tigerspite, Sleepless",
